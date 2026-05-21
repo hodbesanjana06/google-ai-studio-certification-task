@@ -1,0 +1,8 @@
+{
+  "name": "Smart Email Generator",
+  "description": "A professional AI-powered email writing assistant that generates context-aware, clear, and perfectly toned emails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
